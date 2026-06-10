@@ -1,5 +1,4 @@
-```md
-<h1 align="center">Hi 👋, I'm Hardeep Singh</h1>
+<h1 align="center">Hi, I'm Hardeep Singh</h1>
 <h3 align="center">BCA Student | Data Analytics Enthusiast | Full Stack Learner</h3>
 
 <p align="center">
@@ -8,7 +7,7 @@
 
 ---
 
-# 🚀 About Me
+# About Me
 
 I am a passionate BCA student driven by curiosity for Data Science, Machine Learning, Artificial Intelligence, Data Analytics, and Full Stack Development.
 
@@ -20,7 +19,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 🌐 Socials
+# Socials
 
 <p align="left">
 <a href="https://linkedin.com/in/dhaliwalhardeepsingh" target="blank">
@@ -34,7 +33,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
 <p align="left">
 
@@ -62,7 +61,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 📊 GitHub Analytics Dashboard
+# GitHub Analytics Dashboard
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=yo-meharry&show_icons=true&theme=tokyonight" />
@@ -70,7 +69,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 📈 Most Used Languages
+# Most Used Languages
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yo-meharry&layout=compact&theme=tokyonight" />
@@ -78,7 +77,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 🔥 Streak Statistics
+# Streak Statistics
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=yo-meharry&theme=tokyonight" />
@@ -86,7 +85,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 🏆 GitHub Achievements
+# GitHub Achievements
 
 <p align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=yo-meharry&theme=tokyonight&row=1&column=7" />
@@ -94,7 +93,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 📅 Contribution Calendar
+# Contribution Calendar
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=yo-meharry&theme=tokyo-night" />
@@ -102,7 +101,7 @@ With a strong interest in both development and data-driven technologies, I am co
 
 ---
 
-# 👀 Profile Views
+# Profile Views
 
 <p align="left">
 <img src="https://komarev.com/ghpvc/?username=yo-meharry&label=Profile%20Views&color=0e75b6&style=flat" />
@@ -111,4 +110,3 @@ With a strong interest in both development and data-driven technologies, I am co
 ---
 
 <h3 align="center">✨ “Code. Learn. Build. Improve. Repeat.” ✨</h3>
-```
